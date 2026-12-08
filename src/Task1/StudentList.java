@@ -1,3 +1,5 @@
+package Task1;
+
 public class StudentList {
 
     class Node {
@@ -11,8 +13,8 @@ public class StudentList {
     }
     private Node head = null;
 
-    public void addStudent(Student i) {
-        Node newNode = new Node(i);  // Add a new student to the end of the list
+    public void addStudent(Student student) {
+        Node newNode = new Node(student);  // Add a new student to the end of the list
 
         if (head == null) {
             head = newNode;   // If list is empty, new node becomes head
@@ -34,7 +36,7 @@ public class StudentList {
         if (head.data.getStudentId() == id) {    // Case 2: The student to remove is at the head
             String deletedName = head.data.getName(); // keep the name for print the student name
             head = head.next;
-            System.out.println("Student with ID " + id + " removed." + (deletedName));
+            System.out.println("Student with ID " + id + " removed. " + (deletedName));
             return; }
 
         Node temp = head;
