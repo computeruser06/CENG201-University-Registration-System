@@ -78,4 +78,30 @@ public class StudentList {
             temp = temp.next;
         }
     }
+
+    //Using Bubble Sort students by GPA
+    public void bubbleSort() {
+        if (head == null) {
+            return;
+        }
+
+        Node current= head;
+        while (current !=null) {
+            Node nextNode = head;
+
+            while (nextNode.next != null) {
+                //We compare side by side students by GPA (high to low)
+                if (nextNode.data.getGpa() < nextNode.next.data.getGpa()) {
+                    //Then swap the student references
+                    Student temp = nextNode.data;
+                    nextNode.data = nextNode.next.data;
+                    nextNode.next.data = temp;
+                }
+                nextNode = nextNode.next;
+            }
+
+            //We move to the next student
+            current = current.next;
+        }
+    }
 }
