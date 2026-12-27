@@ -11,7 +11,7 @@ public class StudentList {
             this.next = null;
         }
     }
-    private Node head = null;
+    private Node head = null; // start of the list
 
     public void addStudent(Student student) {
         Node newNode = new Node(student);  // Add a new student to the end of the list

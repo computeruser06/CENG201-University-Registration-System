@@ -11,10 +11,14 @@ import Task3.DropStack;
 
 public class UniversitySystem {
 
+
+    // The three data lists of our project.
     private StudentList studentList = new StudentList();
     private RegistrationQueue registrationQueue = new RegistrationQueue();
     private DropStack dropStack = new DropStack();
 
+
+    //We add the data to the right list.
     public void addStudent(Student s) {
         studentList.addStudent(s); }
 
@@ -41,17 +45,17 @@ public class UniversitySystem {
     }
     // print methods for each part
     public void printStudents() {
-        System.out.println("\n--- Students ---");
+        System.out.println("\n═════ Students ═════");
         studentList.printList();
     }
 
     public void printRegistrationQueue() {
-        System.out.println("--- Registration Queue (Size: " + registrationQueue.size() + ") ---");
+        System.out.println("═════ Registration Queue (Size: " + registrationQueue.size() + ") ═════");
         registrationQueue.printQueue();
     }
 
     public void printDropStack() {
-        System.out.println("--- Drop Stack ---");
+        System.out.println("═════ Drop Stack ═════");
         dropStack.printStack();
     }
 
@@ -65,7 +69,7 @@ public class UniversitySystem {
     // sort students by GPA and print
     public void printSortedStudents() {
         studentList.bubbleSort();
-        System.out.println("\n--- Students Sorted by GPA ---");
+        System.out.println("\n═════ Students Sorted by GPA ═════");
         studentList.printList();
     }
 }

@@ -8,6 +8,7 @@ public class RegistrationRequest {
     private long requestTime;
 
 
+    //It gives value for the new request.
     public RegistrationRequest(String courseCode, int studentId, long requestTime) {
         this.courseCode = courseCode;
         this.studentId = studentId;

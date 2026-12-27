@@ -12,6 +12,7 @@ public class RegistrationQueue {
         }
     }
 
+    //front and back of the queue
     private Node head = null;
     private Node tail = null;
 

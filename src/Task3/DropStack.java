@@ -12,7 +12,7 @@ public class DropStack {
         }
     }
 
-    private Node top = null;
+    private Node top = null; // stack top
 
     // add new record to top
     public void push(DropRecord r) {
